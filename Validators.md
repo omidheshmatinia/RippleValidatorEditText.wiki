@@ -4,30 +4,40 @@ This Library contains 7 ready validator. It also let you to write you custom val
 
 All validators should be written in code. For using these validators, you should use this method.
 
-`RVEValidatorFactory.getValidator(TYPE,ERROR_TEXT,SPECIAL_OBJECT)`
+`RVEValidatorFactory.getValidator(VALIDATOR_TYPE,ERROR_TEXT,SPECIAL_OBJECT)`
+***
+### EMPTY
+It prevent your input box to be empty.
 
-#### EMPTY
-    It prevent your input box to be empty.
+`RVEValidatorFactory.getValidator(RVEValidatorType.EMPTY,"Name can't be empty",null)`
 
-#### EMAIL
-    It uses regular expression to verify the entered email is correct.
+### EMAIL
+It uses regular expression to verify the entered email is correct.
 
-#### EQUAL
-  It check whether the entered text is equal to something.
+`RVEValidatorFactory.getValidator(RVEValidatorType.EMAIL,"Email is not correct",null)`
+
+### EQUAL
+It check whether the entered text is equal to something.
 
 `RVEValidatorFactory.getValidator(RVEValidatorType.EQUAL,"Name should Be Angelina","Angelina")`
 
+### BEGIN
+It check whether the beginning of entered text is the same as something you want
 
-#### BEGIN
-    It check whether the beginning of entered text is the same as something you want
+`RVEValidatorFactory.getValidator(RVEValidatorType.BEGIN,"Name should Begin with A","A")`
 
-#### END
-    It check whether the end of entered text is the same as something you want
+### END
+It check whether the end of entered text is the same as something you want
   
-#### MIN_LENGTH
-    It prevent the text to be less than your desired number of words
+`RVEValidatorFactory.getValidator(RVEValidatorType.END,"Email Should End with com","com")`
 
-#### PHONE
-    It check whether the entered text is a valid phone number
+### MIN_LENGTH
+It prevent the text to be less than your desired number of words
 
+`RVEValidatorFactory.getValidator(RVEValidatorType.MIN_LENGTH,"Minimum length is 5 words",5)`
+
+### PHONE
+It check whether the entered text is a valid phone number
+
+`RVEValidatorFactory.getValidator(RVEValidatorType.PHONE,"Phone number is wrong",null)`
 
