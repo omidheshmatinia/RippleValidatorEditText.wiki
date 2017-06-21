@@ -41,3 +41,14 @@ It check whether the entered text is a valid phone number
 
 `RVEValidatorFactory.getValidator(RVEValidatorType.PHONE,"Phone number is wrong",null)`
 
+***
+# Custom validation
+You can also write your custom validation in code :
+
+```xml
+new RVEValidator() {   
+   @Override public boolean isValid(@NonNull CharSequence text) { 
+      // DO YOUR LOGIC HERE
+   }     
+}
+```
